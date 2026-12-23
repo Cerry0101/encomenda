@@ -7,9 +7,33 @@ h1,h2{font-weight:500;letter-spacing:-.055em;margin:22px 0;line-height:1.01}h1{f
 section,footer{padding-block:85px}h2{font-size:clamp(40px,4vw,72px)}.split{display:grid;grid-template-columns:1fr 1.15fr;gap:7vw}details{border-bottom:1px solid #bacbbd}summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-size:clamp(20px,1.65vw,30px);letter-spacing:-.035em;padding:22px 0}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:#507e33;font-size:28px}details[open] summary:after{content:"−"}details p{margin-top:0;font-size:16px}.gallery{background:#e9f0e5}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}.grid button{text-align:left;padding:0;font-size:20px}.grid img,#sobre img{display:block;width:100%;border-radius:15px;object-fit:cover;aspect-ratio:1.15;margin-bottom:18px;transition:.35s}.grid img{object-position:bottom}.grid button:hover img{transform:translateY(-6px)}#sobre{align-items:center}#sobre img{aspect-ratio:1.1;object-position:center 58%}footer{background:#093421;color:white}footer p{color:white;font-size:16px}dialog{padding:12px;border:0;border-radius:15px;background:#103927;color:white}dialog img{display:block;max-height:75svh;max-width:85vw}dialog::backdrop{background:#00180de0}dialog button{position:absolute;top:18px;right:18px;background:#103927;font-size:26px}dialog div{padding:12px}
 @media(max-width:800px){nav{height:78px}.links,nav .cta{display:none}#toggle{display:block;font-size:26px}.links.show{display:grid;position:absolute;top:78px;left:0;width:100%;background:#093421;padding:28px 6%;gap:24px;z-index:2}.split,.grid{grid-template-columns:1fr;gap:24px}section,footer{padding-block:52px}.cover{object-position:80% 50%;height:102%;top:-2%}header{height:94svh;min-height:670px;max-height:880px}header:after{background:linear-gradient(#031c12a6,transparent 27%,#032518ac 49%,#032518fa 90%)}.intro{margin:auto 0 38px}.intro p{font-size:16px;margin:18px 0 24px;max-width:400px}h1{font-size:clamp(39px,10vw,66px);margin:14px 0}h1 span{display:block}.caption{display:none}.row{padding-bottom:25px}.label{letter-spacing:1.6px}.controls{width:100%}.track{flex:1}.brand{transform:scale(.85);transform-origin:left}.grid img{aspect-ratio:1.45}#sobre img{margin:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pair{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:2px;border-radius:18px;overflow:hidden;background:#dae6d7;isolation:isolate}
+.pair button{position:relative;overflow:hidden;aspect-ratio: .84;background:#123d2b}
+.pair img{height:100%;width:100%;margin:0;border-radius:0;object-position:center;transition:transform .65s}
+.pair button:after{content:'';position:absolute;inset:0;background:linear-gradient(#103e2417 35%,#062d2080 70%,#042b1bef)}
+.pair button:hover img,.pair button:focus-visible img{transform:scale(1.06)}
+.pair button:focus-visible{outline:3px solid var(--lime);outline-offset:-5px}
+.pair h3{pointer-events:none;position:absolute;bottom:8%;left:6%;right:4%;margin:0;color:white;font-size:clamp(22px,2.1vw,38px);font-weight:500;letter-spacing:-.035em}
+.pair svg{position:absolute;top:14px;right:14px;z-index:1;border-radius:100%;padding:9px;width:39px;background:#062e21a6;color:white}
+.pair img[src="TC_07404.webp"]{object-position:left}.pair img[src="TC_06661.webp"]{object-position:27% center}
+.pair img[src="TC_07615.webp"]{object-position:64% center}
+.pair img[src="station.webp"]{object-position:80% center}
+#sobre img{object-position:top}
+dialog{max-width:96vw;padding:0;border:0;overflow:hidden}dialog img{width:min(90vw,1100px);height:70svh;object-fit:contain;background:#03180f;max-width:none}
+dialog .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:90vw}
+dialog .bar button{position:static;flex:none}dialog span{text-align:center}
+@media(max-width:800px){
+.grid{display:flex;overflow:auto;scroll-snap-type:x mandatory;gap:14px;margin:25px -6vw 0;padding:0 6vw 16px;scroll-padding:0 6vw;scrollbar-color:#578854 #d2dfcf;scrollbar-width:thin}
+.pair{flex:0 0 min(94%,520px);scroll-snap-align:start}
+.pair button{aspect-ratio:.58}.pair h3{font-size:24px;bottom:22px}.pair svg{width:34px;top:10px;right:9px}
+dialog img{height:58svh}
+}
+@media(prefers-reduced-motion:reduce){.pair img{transition:none}}
 </style>
 <header id="inicio">
-<img class="cover" src="46370.jpg" alt="Coleta em um córrego na Amazônia">
+<img class="cover" src="46370.webp" alt="Coleta em um córrego na Amazônia">
 <nav><a class="brand" href="#inicio" aria-label="AMOM Engenharia Ambiental"><svg viewBox="0 0 54 56" fill="none" stroke="currentColor" stroke-width="4"><path d="M3 55V3H51V55M10 25V11Q10 10 13 10H41Q44 10 44 12V25Z M10 55V32H22Q27 35 32 32H44V55M17 53V39Q27 42 37 39V53ZM23 47H31"/></svg><div><b>AMOM.</b><small>ENGENHARIA AMBIENTAL</small></div></a>
 <div class="links"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
 <a class="cta" href="https://wa.me/5591989140251"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17a10 10 0 1 1 4 4l-6 1z"/><path d="M8 7q-2 3 3 7t6 1l-3-2-1 1-4-4 1-1z"/></svg>Falar com Jamil</a><button id="toggle" aria-label="Menu" aria-expanded="false">☰</button></nav>
@@ -23,20 +47,46 @@ section,footer{padding-block:85px}h2{font-size:clamp(40px,4vw,72px)}.split{displ
 <details><summary>Solo, fauna e vegetação</summary><p>Diagnóstico de áreas contaminadas, planos de recuperação de áreas degradadas, acompanhamento de supressão vegetal e planejamento do resgate de fauna.</p></details>
 <details><summary>Estudos e geoprocessamento</summary><p>Análise de imagens de satélite, diagnósticos ambientais, estudos hidrogeológicos e estudos de impacto de vizinhança.</p></details></div></section>
 <section class="gallery" id="portfolio"><div class="label">Portfólio</div><h2>Trabalho em campo</h2><div class="grid"></div></section>
-<section class="split" id="sobre"><img src="2.jpg" loading="lazy" alt="Jamil em análise de água em Barcarena"><div><div class="label">Sobre o engenheiro</div><h2>Jamil Amorim</h2><strong>Engenheiro ambiental e sanitarista</strong><p>Especialista em análises ambientais, Jamil atua no Pará em campanhas de coleta, medição e avaliação da qualidade da água e do ar.</p><p>Na AMOM, trabalha com uma equipe multidisciplinar que atende desde pequenos empreendimentos até grandes indústrias na Amazônia.</p>CREA/PA 1520961367</div></section></main>
+<section class="split" id="sobre"><img src="2.webp" loading="lazy" alt="Jamil em análise de água em Barcarena"><div><div class="label">Sobre o engenheiro</div><h2>Jamil Amorim</h2><strong>Engenheiro ambiental e sanitarista</strong><p>Especialista em análises ambientais, Jamil atua no Pará em campanhas de coleta, medição e avaliação da qualidade da água e do ar.</p><p>Na AMOM, trabalha com uma equipe multidisciplinar que atende desde pequenos empreendimentos até grandes indústrias na Amazônia.</p>CREA/PA 1520961367</div></section></main>
 <footer id="contato" class="split"><div><div class="label">Contato</div><h2>Vamos conversar sobre seu projeto?</h2></div><div><a class="cta" href="https://wa.me/5591989140251">Falar pelo WhatsApp</a><p><a href="tel:+5591989140251">(91) 98914-0251</a></p><p><a href="mailto:jamil@amomengenharia.com">jamil@amomengenharia.com</a></p><a href="#inicio">Voltar ao início</a></div></footer>
-<dialog aria-label="Registro de campo"><button aria-label="Fechar" onclick="this.parentNode.close()">×</button><img alt=""><div></div></dialog>
+<dialog aria-label="Registro de campo"><button aria-label="Fechar" onclick="this.parentNode.close()">×</button><img alt=""><div class="bar"><button aria-label="Anterior" onclick="viewPhoto(-1)">❮</button><span aria-live="polite"></span><button aria-label="Próxima" onclick="viewPhoto(1)">❯</button></div></dialog>
 <script>
 const q=s=>document.querySelector(s),menu=q('.links'),btn=q('#toggle'),hero=q('.cover'),modal=q('dialog')
 btn.onclick=()=>{let open=menu.classList.toggle('show');btn.setAttribute('aria-expanded',open);btn.textContent=open?'×':'☰'}
 menu.onclick=()=>{if(menu.classList.contains('show'))btn.click()}
 let current=0
-const photos=[['46370','Águas superficiais · Pará'],['6','Qualidade do ar · Vitória do Xingu, PA'],['BBB14','Vistoria em campo']]
-function slide(d){current=(current+d+3)%3;let [src,title]=photos[current];hero.src=src+'.jpg';hero.alt=title;q('.caption span').textContent=title;q('#num').textContent='0'+(current+1);q('.track div').style.width=(current+1)*100/3+'%';if(!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.animate([{opacity:.35},{opacity:1}],400)}
+const photos=[['46370','Águas superficiais · Pará'],['station','Qualidade do ar · Vitória do Xingu, PA'],['BBB14','Vistoria em campo']]
+function slide(d){current=(current+d+3)%3;let [src,title]=photos[current];hero.src=src+(src==='BBB14'?'.jpg':'.webp');hero.alt=title;q('.caption span').textContent=title;q('#num').textContent='0'+(current+1);q('.track div').style.width=(current+1)*100/3+'%';if(!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.animate([{opacity:.35},{opacity:1}],400)}
 let start
 hero.parentNode.ontouchstart=e=>start=e.touches[0].clientX
 hero.parentNode.ontouchend=e=>{let dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>70)slide(dx<0?1:-1)}
-for(const [file,title] of [['4','Coleta de água superficial'],['6','Monitoramento do ar'],['TC_07404','Medição de ruído'],['TC_07706','Coleta em ponto de drenagem'],['46370','Medição em córrego'],['2','Análise de água para consumo']]){
-let b=document.createElement('button'),img=new Image();img.src=file+'.jpg';img.alt='';img.loading='lazy';b.append(img,title);q('.grid').append(b);b.onclick=()=>{q('dialog img').src=img.src;q('dialog div').textContent=title;modal.showModal()}}
+
+const groups=[
+ ['Coleta de água superficial',['4','Coleta de amostra com haste'],['TC_06661','Medição da largura do córrego']],
+ ['Monitoramento do ar',['6','Ajuste do amostrador de ar'],['station','Estação de monitoramento ao ar livre']],
+ ['Medição de ruído',['TC_07404','Técnico em medição de ruído'],['TC_07615','Medidor de nível sonoro em campo']],
+ ['Coleta em rede de drenagem',['TC_07654','Coleta em caixa de drenagem'],['TC_07643','Transferência da amostra para o frasco']]
+]
+let selected=0,items=[]
+for(const [name,...images] of groups){
+ const pair=document.createElement('article'),title=document.createElement('h3')
+ pair.className='pair';title.textContent=name
+ for(const [file,desc] of images){
+  const index=items.push({file,name,desc})-1,b=document.createElement('button'),img=new Image()
+  img.src=file+'.webp';img.alt=desc;img.loading='lazy'
+  b.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>'
+  b.setAttribute('aria-label','Ampliar · '+desc);b.append(img);pair.append(b)
+  b.onclick=()=>{selected=index;viewPhoto(0);modal.showModal()}
+ }
+ pair.append(title);q('.grid').append(pair)
+}
+function viewPhoto(delta){
+ selected=(selected+delta+items.length)%items.length
+ const {file,name,desc}=items[selected],img=q('dialog img')
+ img.src=file+'.webp';img.alt=desc;q('dialog span').textContent=name+' · '+(selected+1)+' / '+items.length
+}
+modal.onkeydown=e=>{if(e.key==='ArrowRight')viewPhoto(1);if(e.key==='ArrowLeft')viewPhoto(-1)}
+modal.ontouchstart=e=>start=e.touches[0].clientX
+modal.ontouchend=e=>{const x=e.changedTouches[0].clientX-start;if(Math.abs(x)>50)viewPhoto(x<0?1:-1)}
 modal.onclick=e=>{if(e.target===modal)modal.close()}
 </script></html>
