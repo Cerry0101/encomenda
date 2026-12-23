@@ -59,8 +59,34 @@ header:before{background-position:-330px bottom;opacity:.25}
 #sobre img{border-radius:4px}
 }
 @media(max-width:375px){.intro .actions{gap:12px}.intro .cta{font-size:13px;padding:14px 11px}.download{font-size:13px;gap:4px}}
+
+header:before,.gallery:before,footer:before,#servicos:before,#sobre:before{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+ background:url("relevo.svg?v=2") repeat;background-size:clamp(630px,61vw,1120px);
+ opacity:.66;mask-image:radial-gradient(ellipse 59% 67% at 0 95%,black,transparent 94%),radial-gradient(ellipse 43% 56% at 100% 0,black,transparent)
+}
+header:before{z-index:0;background-position:-17vw 16vh}
+header>*:not(.cover){position:relative}
+header nav{z-index:4}
+header .intro,header .row{z-index:1}
+#servicos,#sobre{position:relative;isolation:isolate}
+#servicos:before,#sobre:before{filter:brightness(.38);opacity:.34;mask-image:radial-gradient(ellipse 49% 65% at 12% 103%,black,transparent);background-position:-10vw 0}
+#sobre:before{mask-image:radial-gradient(ellipse 44% 63% at 101% 98%,black,transparent)}
+.gallery:before,footer:before{mask-image:radial-gradient(ellipse 60% 45% at 85% 0,black,transparent),radial-gradient(ellipse 40% 55% at 0 102%,black,transparent);background-position:right -150px top -202px}
+.survey{position:absolute!important;inset:3% 2%;pointer-events:none;opacity:.5;background:linear-gradient(#cbff9230 1px,transparent 1px),linear-gradient(90deg,#cbff9230 1px,transparent 1px);background-size:8.333% 12.5%;mask-image:linear-gradient(90deg,black,transparent 63%,black)}
+.survey:before,.survey:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#d4ffa4 0 1px,transparent 1px 16px) left top/100% 5px no-repeat}
+.survey:after{transform:rotate(180deg)}
+.north{position:absolute!important;right:var(--pad);bottom:110px;width:68px;color:#d5ffab;filter:drop-shadow(0 1px 4px #032619)}
+@media(max-width:800px){
+header:before{background-size:510px;background-position:-196px -108px;mask-image:radial-gradient(ellipse 79% 47% at 5% 7%,black,transparent),radial-gradient(ellipse 65% 40% at 101% 84%,black,transparent)}
+.north{bottom:24px;width:48px}
+.controls{width:calc(100% - 60px);gap:8px}
+#num{margin-left:0}
+.survey{inset:1.5% 3%}
+#servicos:before{mask-image:radial-gradient(ellipse 68% 40% at 98% 3%,black,transparent)}
+}
 </style>
-<header id="inicio">
+<header id="inicio"><div aria-hidden="true" class="survey"></div><svg class="north" aria-hidden="true" viewBox="0 0 80 98" fill="none" stroke="currentColor"><text x="40" y="13" text-anchor="middle" font-family="Arial" font-size="13" fill="currentColor" stroke="none">N</text><circle cx="40" cy="56" r="28"/><circle cx="40" cy="56" r="23"/><path d="M40 20v72M4 56h72"/><path d="M40 31L30 71L40 63L50 71Z" fill="currentColor"/></svg>
 <img class="cover" src="46370.webp" alt="Coleta em um córrego na Amazônia">
 <nav><a class="brand" href="#inicio" aria-label="AMOM Engenharia Ambiental"><svg viewBox="0 0 54 56" fill="none" stroke="currentColor" stroke-width="4"><path d="M3 55V3H51V55M10 25V11Q10 10 13 10H41Q44 10 44 12V25Z M10 55V32H22Q27 35 32 32H44V55M17 53V39Q27 42 37 39V53ZM23 47H31"/></svg><div><b>AMOM.</b><small>ENGENHARIA AMBIENTAL</small></div></a>
 <div class="links"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
