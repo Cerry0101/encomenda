@@ -55,3 +55,15 @@ main p{font-size:17px}
 main section{scroll-margin-top:56px}
 }
 main #sobre h2{color:#fbfcf5}.pilha .foto:first-child img{object-position:left top}
+main #sobre{
+ display:flex;align-items:center;min-height:clamp(550px,46vw,850px);
+ background:linear-gradient(90deg,#052c24f7 0%,#052c24e6 27%,#052c2499 47%,#052c2412 76%),url(arvore.webp) 75% center/cover;
+}
+#sobre .copy{max-width:min(47vw,650px)}
+#sobre h2 em{display:block}
+#sobre:before{display:none}
+main #sobre:after{opacity:.3;mask-image:linear-gradient(36deg,black,transparent 32%)}
+@media(max-width:800px){
+ main #sobre{align-items:end;padding-top:240px;background:linear-gradient(0deg,#042e26 0%,#052c24ef 37%,#052c24be 56%,#052c2410 90%),url(arvore.webp) 83% top/cover}
+ #sobre .copy{max-width:100%}
+}
