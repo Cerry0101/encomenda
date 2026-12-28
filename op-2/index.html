@@ -85,7 +85,7 @@ header:before{background-size:510px;background-position:-196px -108px;mask-image
 .survey{inset:1.5% 3%}
 #servicos:before{mask-image:radial-gradient(ellipse 68% 40% at 98% 3%,black,transparent)}
 }
-</style><link rel="stylesheet" href="campo.css?v=lista">
+</style><link rel="stylesheet" href="campo.css?v=aguas">
 <header id="inicio"><div aria-hidden="true" class="survey"></div><svg class="north" aria-hidden="true" viewBox="0 0 80 98" fill="none" stroke="currentColor"><text x="40" y="13" text-anchor="middle" font-family="Arial" font-size="13" fill="currentColor" stroke="none">N</text><circle cx="40" cy="56" r="28"/><circle cx="40" cy="56" r="23"/><path d="M40 20v72M4 56h72"/><path d="M40 31L30 71L40 63L50 71Z" fill="currentColor"/></svg>
 <img class="cover" src="46370.webp" alt="Coleta em um córrego na Amazônia">
 <nav><a class="brand" href="#inicio" aria-label="AMOM Engenharia Ambiental"><svg viewBox="0 0 54 56" fill="none" stroke="currentColor" stroke-width="4"><path d="M3 55V3H51V55M10 25V11Q10 10 13 10H41Q44 10 44 12V25Z M10 55V32H22Q27 35 32 32H44V55M17 53V39Q27 42 37 39V53ZM23 47H31"/></svg><div><b>AMOM.</b><small>ENGENHARIA AMBIENTAL</small></div></a>
@@ -113,13 +113,19 @@ header:before{background-size:510px;background-position:-196px -108px;mask-image
 <details name="licenca"><summary>Obras, fauna e vegetação</summary><ul><li>Acompanhamento e gestão ambiental de obras</li><li>Acompanhamento de supressão vegetal</li><li>Plano de Acompanhamento de Supressão Vegetal</li><li>Plano de Afugentamento e Resgate de Fauna</li><li>Plano de Recuperação de Áreas Degradadas (PRAD)</li></ul></details>
 </div></div><div class="folha" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M6 21C1 5 16 9 23 3C24 16 18 24 6 21ZM3 25Q8 17 17 12"/></svg></div></section>
 <section id="agua"><span class="mapa" aria-hidden="true"></span><h2>Qualidade da <em>água</em></h2>
-<div class="par"><button class="foto" aria-label="Ampliar · Coleta de água superficial"><img src="4.webp" alt="Coleta de água superficial" loading="lazy"></button><button class="foto" aria-label="Ampliar · Medição em córrego"><img src="TC_06661.webp" alt="Medição em córrego" loading="lazy"></button></div>
-<div class="dados">
-<div><h3>Rios e nascentes</h3><p>Coleta de amostras, medição de vazão e avaliação de parâmetros físicos, químicos e biológicos.</p></div>
-<div><h3>Potabilidade</h3><p>Análise da água para consumo humano em pontos da rede de abastecimento.</p></div>
-<div><h3>Água subterrânea</h3><p>Monitoramento de poços, testes de bombeamento e estudos hidrogeológicos.</p></div>
-<div><h3>Efluentes</h3><p>Avaliação da qualidade dos efluentes e do desempenho dos sistemas de tratamento.</p></div>
-</div><div class="folha" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M6 21C1 5 16 9 23 3C24 16 18 24 6 21ZM3 25Q8 17 17 12"/></svg></div></section>
+<div class="waters" role="tablist" aria-label="Tipo de água"><button type="button" role="tab" id="tipo0" aria-controls="agua0" aria-selected="true" tabindex="0">Água superficial</button><button type="button" role="tab" id="tipo1" aria-controls="agua1" aria-selected="false" tabindex="-1">Potabilidade</button><button type="button" role="tab" id="tipo2" aria-controls="agua2" aria-selected="false" tabindex="-1">Água subterrânea</button><button type="button" role="tab" id="tipo3" aria-controls="agua3" aria-selected="false" tabindex="-1">Efluentes</button></div>
+<div id="agua0" class="water" role="tabpanel" aria-labelledby="tipo0" >
+<button class="foto" aria-label="Ampliar · Coleta de água superficial com haste em um córrego"><img src="4.webp" alt="Coleta de água superficial com haste em um córrego" loading="lazy"></button>
+<div><h3>Rios e nascentes</h3><p>Nos rios, córregos e nascentes, a equipe coleta amostras e mede a vazão. A análise de parâmetros físicos, químicos e biológicos ajuda a avaliar a qualidade da água no trecho estudado.</p><a class="norma" target="_blank" rel="noopener" href="https://conama.mma.gov.br/?id=450&amp;option=com_sisconama&amp;task=arquivo.download">Resolução CONAMA nº 357/2005</a></div></div>
+<div id="agua1" class="water" role="tabpanel" aria-labelledby="tipo1" hidden>
+<button class="foto" aria-label="Ampliar · Análise de água em bebedouro"><img src="2.webp" alt="Análise de água em bebedouro" loading="lazy"></button>
+<div><h3>Água para consumo</h3><p>A equipe coleta amostras em torneiras e bebedouros e realiza medições no local. As análises físicas, químicas e microbiológicas ajudam a verificar se a água atende ao padrão de potabilidade.</p><a class="norma" target="_blank" rel="noopener" href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_24_05_2021_rep.html">Portaria GM/MS nº 888/2021</a></div></div>
+<div id="agua2" class="water" role="tabpanel" aria-labelledby="tipo2" hidden>
+<button class="foto" aria-label="Ampliar · Ilustração de um poço em corte, com camadas de solo e aquífero"><img src="poco.svg" alt="Ilustração de um poço em corte, com camadas de solo e aquífero" loading="lazy"></button>
+<div><h3>Poços e aquíferos</h3><p>O monitoramento de poços avalia a qualidade da água subterrânea de acordo com o uso previsto. Testes de bombeamento e estudos hidrogeológicos complementam a avaliação da disponibilidade de água.</p><a class="norma" target="_blank" rel="noopener" href="https://conama.mma.gov.br/?id=545&amp;option=com_sisconama&amp;task=arquivo.download">Resolução CONAMA nº 396/2008</a><small>Ilustração técnica</small></div></div>
+<div id="agua3" class="water" role="tabpanel" aria-labelledby="tipo3" hidden>
+<button class="foto" aria-label="Ampliar · Ilustração de tanques de tratamento e ponto de saída de efluentes"><img src="tratamento.svg" alt="Ilustração de tanques de tratamento e ponto de saída de efluentes" loading="lazy"></button>
+<div><h3>Tratamento e lançamento</h3><p>A equipe acompanha a qualidade dos efluentes e o desempenho do sistema de tratamento. As análises no ponto de saída permitem comparar os resultados com as condições de lançamento aplicáveis.</p><a class="norma" target="_blank" rel="noopener" href="https://conama.mma.gov.br/?id=627&amp;option=com_sisconama&amp;task=arquivo.download">Resolução CONAMA nº 430/2011</a><small>Ilustração técnica</small></div></div><div class="folha" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M6 21C1 5 16 9 23 3C24 16 18 24 6 21ZM3 25Q8 17 17 12"/></svg></div></section>
 <section id="ar"><span class="mapa" aria-hidden="true"></span><div class="copy"><h2>Qualidade do <em>ar</em></h2>
 <div><h3>Ambientes externos</h3><p>Medição de partículas em suspensão e gases como ozônio, monóxido de carbono e dióxido de enxofre.</p></div>
 <div><h3>Ambientes internos</h3><p>Avaliação de dióxido de carbono, partículas, fungos e bactérias em espaços fechados.</p></div>
@@ -146,6 +152,23 @@ hero.parentNode.ontouchstart=e=>start=e.touches[0].clientX
 hero.parentNode.ontouchend=e=>{let dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>70)slide(dx<0?1:-1)}
 
 
+
+const types=[...document.querySelectorAll('.waters button')]
+function selectWater(index){
+ types.forEach((t,i)=>{
+ t.setAttribute('aria-selected',String(index===i))
+ t.tabIndex=index===i?0:-1
+ document.getElementById(t.getAttribute('aria-controls')).hidden=i!==index
+ })
+}
+types.forEach((t,i)=>{
+ t.onclick=()=>selectWater(i)
+ t.onkeydown=e=>{
+ const next={ArrowRight:(i+1)%4,ArrowLeft:(i+3)%4,Home:0,End:3}[e.key]
+ if(next===undefined)return
+ e.preventDefault();selectWater(next);types[next].focus()
+ }
+})
 let selected=0
 const shots=[...document.querySelectorAll('.foto')]
 function viewPhoto(d){
