@@ -58,14 +58,31 @@ main #sobre h2{color:#fbfcf5}.pilha .foto:first-child img{object-position:left t
 main #sobre{
  display:flex;align-items:center;justify-content:flex-end;min-height:clamp(550px,46vw,850px);
 }
-main #sobre:before{content:"";display:block;position:absolute;inset:0;z-index:-1;transform:scaleX(-1);opacity:1;filter:none;mask-image:none;
- background:linear-gradient(90deg,#052c24f7 0%,#052c24e6 27%,#052c2499 47%,#052c2412 76%),url(arvore.webp) 75% center/cover;
+
+main #sobre{background:#052c24}
+main #sobre:before{
+ content:"";position:absolute;inset:0 auto 0 0;width:48%;z-index:-1;opacity:1;filter:none;mask-image:none;
+ background:linear-gradient(90deg,transparent 60%,#052c2412 74%,#052c24 100%),url(campo-amom.jpg) center 47%/cover no-repeat;
 }
 #sobre .copy{width:min(43vw,600px)}
 #sobre h2 em{display:block}
-
 main #sobre:after{transform:scaleX(-1);opacity:.3;mask-image:linear-gradient(36deg,black,transparent 32%)}
 @media(max-width:800px){
- main #sobre{align-items:end;padding-top:240px} main #sobre:before{background:linear-gradient(0deg,#042e26 0%,#052c24ef 37%,#052c24be 56%,#052c2410 90%),url(arvore.webp) 83% top/cover}
- #sobre .copy{width:96%}
+ main #sobre{align-items:end;padding-top:clamp(300px,88vw,540px)}
+ main #sobre:before{width:100%;height:clamp(365px,106vw,650px);background:linear-gradient(0deg,#052c24,transparent 37%),url(campo-amom.jpg) center 45%/cover no-repeat}
+ #sobre .copy{width:100%}
+}
+
+main #sobre{background:#052c24}
+main #sobre:before{
+ content:"";position:absolute;inset:0 auto 0 0;width:48%;z-index:-1;opacity:1;filter:none;mask-image:none;
+ background:linear-gradient(90deg,transparent 60%,#052c2412 74%,#052c24 100%),url(campo-amom.jpg) center 47%/cover no-repeat;
+}
+#sobre .copy{width:min(43vw,600px)}
+#sobre h2 em{display:block}
+main #sobre:after{transform:scaleX(-1);opacity:.3;mask-image:linear-gradient(36deg,black,transparent 32%)}
+@media(max-width:800px){
+ main #sobre{align-items:end;padding-top:clamp(300px,88vw,540px)}
+ main #sobre:before{width:100%;height:clamp(365px,106vw,650px);background:linear-gradient(0deg,#052c24,transparent 37%),url(campo-amom.jpg) center 45%/cover no-repeat}
+ #sobre .copy{width:100%}
 }
