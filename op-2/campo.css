@@ -128,3 +128,33 @@ main #sobre .foto img{object-position:center 46%}
 #ar .referencias{border-top:1px solid #ffffff45;padding-top:16px;margin:25px 0 0;font-size:16px}
 #ar strong{display:block;color:var(--lime);margin-bottom:4px}
 @media(max-width:800px){#ar .copy{padding:0}#ar .label{letter-spacing:1.2px}}
+/* Alternância de superfícies e cotas de desenho técnico */
+body{--paper:#f6f8f0;--forest:#175640;--ink-dark:#103f32;--olive:#436b38}
+header:before,main section:after,main #sobre:before,footer:before{display:none}
+header .survey,main .mapa,footer .mapa{opacity:.34}
+main #sobre,main #agua,main #ruido,footer#contato{
+ background:var(--paper);color:var(--ink-dark);--trace:#4d804e;--ink:39,93,48;border:0
+}
+main #licenciamento,main #ar,main #solo{
+ background:var(--forest);color:#fcfff8;--trace:#ceefae;--ink:193,240,169
+}
+main #licenciamento .mapa,main #ruido .mapa,main #sobre .mapa,footer .mapa{--ink:inherit}
+main #sobre h2,footer#contato p,footer#contato .download{color:var(--ink-dark)}
+main :is(#sobre,#agua,#ruido) :is(.label,em,h3),footer#contato :is(em,.label,h3){color:var(--olive)}
+main #sobre .foto{outline-color:#73956899}
+#licenciamento :is(h3,em,.label),#licenciamento summary:after,#licenciamento summary:hover,#licenciamento details[open] summary,#licenciamento li::marker{color:var(--lime)}
+#licenciamento details,#licenciamento .lic-list{border-color:#cbe5d052}
+#licenciamento details[open] ul{color:#f2f8ef}
+footer#contato .cta{background:var(--forest);color:white}
+footer#contato .cta:hover{background:#0a382c}
+footer#contato .download{border-color:var(--olive)}
+footer#contato a:not(.cta):hover{color:var(--olive)}
+main section .folha{color:var(--trace)!important;justify-content:center;height:24px;bottom:24px}
+.folha:before,.folha:after{display:none}
+.eixo{position:absolute;inset:0;z-index:2;width:100%;height:100%;pointer-events:none;color:var(--trace);opacity:.58}
+header .eixo{--trace:#dbfbbc;opacity:.62}
+header>svg.eixo:not(.cover){position:absolute}
+@media(max-width:800px){
+ .folha svg{width:21px}
+ .eixo{opacity:.49}
+}
