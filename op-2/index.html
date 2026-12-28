@@ -160,4 +160,10 @@ modal.onkeydown=e=>{if(e.key==='ArrowRight')viewPhoto(1);if(e.key==='ArrowLeft')
 modal.ontouchstart=e=>start=e.touches[0].clientX
 modal.ontouchend=e=>{const x=e.changedTouches[0].clientX-start;if(Math.abs(x)>50)viewPhoto(x<0?1:-1)}
 modal.onclick=e=>{if(e.target===modal)modal.close()}
+</script>
+<script>
+if(new URLSearchParams(location.search).has('revisao')){
+ const script=document.createElement('script');script.src='revisao.js';document.body.append(script)
+}
 </script></html>
+
