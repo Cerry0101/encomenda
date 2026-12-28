@@ -1,146 +1,110 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AMOM Engenharia Ambiental | Jamil Amorim</title>
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AMOM Engenharia Ambiental | Portfólio de serviços</title>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f9f2;color:#103927;font:16px Arial,sans-serif;--lime:#b9ec78;--pad:max(6vw,(100vw - 1400px)/2)}a,button{color:inherit;text-decoration:none;cursor:pointer}button{font:inherit;background:none;border:0}section,footer,header{padding-inline:var(--pad)}header{height:clamp(670px,88svh,920px);position:relative;isolation:isolate;display:flex;flex-direction:column;color:white;background:#092f20;overflow:hidden}
-.cover,header:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.cover{object-position:73% 51%;transform:scale(1.01);transition:opacity .3s}header:after{content:"";background:linear-gradient(90deg,#032719f5,#062719b8 38%,transparent 78%),linear-gradient(#041c12a6,transparent 30%,transparent 66%,#031d14ce);z-index:-1}
-nav,.links,.cta,.controls,.row,.brand{display:flex;align-items:center}nav,.row{justify-content:space-between}nav{height:100px;border-bottom:1px solid #ffffff40}.brand{gap:9px}.brand svg{width:50px;color:#91ce53}.brand b{display:block;font:bold 29px/1 Arial;letter-spacing:1px}.brand small{font:12px/1 Arial;display:block;transform-origin:left;transform:scaleX(.77);width:113px;white-space:nowrap}.links{gap:3vw;font-size:15px}.links a:hover,nav a:first-child:hover{color:var(--lime)}.cta{border-radius:50px;background:var(--lime);color:#103724;padding:17px 26px;font-weight:bold;font-size:15px;gap:10px;width:fit-content;transition:.25s}.cta:hover{background:#d6ffa4;transform:translateY(-2px)}nav .cta{padding:14px 21px}.cta svg{width:20px}.intro{margin:auto 0}.label{font:bold 12px/1.5 Arial;letter-spacing:2px;text-transform:uppercase;color:#477035;display:flex;align-items:center;gap:14px}.label:before{content:"";width:39px;height:2px;background:currentColor}header .label,footer .label{color:var(--lime)}
-h1,h2{font-weight:500;letter-spacing:-.055em;margin:22px 0;line-height:1.01}h1{font-size:clamp(55px,5.55vw,100px)}em{font-family:Georgia,serif;color:var(--lime);letter-spacing:-.05em;font-size:1.12em}p{line-height:1.6;font-size:18px;max-width:540px;color:#466052}.intro p{color:#f2f6ef;margin:24px 0 32px;max-width:485px}.row{padding-bottom:38px}.controls{gap:12px;font-size:14px}.controls button,dialog button{border:1px solid #ffffff91;border-radius:50%;width:45px;height:45px;display:grid;place-items:center}.controls button:hover{background:#ffffff30}.controls svg{width:21px}.track{height:2px;width:94px;background:#ffffff4d}.track div{height:100%;background:var(--lime);width:33.33%;transition:.35s}#num{margin-left:12px}.caption{display:flex;align-items:center;gap:10px;font-size:14px}.caption svg{color:var(--lime);width:22px}#toggle{display:none}
-section,footer{padding-block:85px}h2{font-size:clamp(40px,4vw,72px)}.split{display:grid;grid-template-columns:1fr 1.15fr;gap:7vw}details{border-bottom:1px solid #bacbbd}summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-size:clamp(20px,1.65vw,30px);letter-spacing:-.035em;padding:22px 0}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:#507e33;font-size:28px}details[open] summary:after{content:"−"}details p{margin-top:0;font-size:16px}.gallery{background:#e9f0e5}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}.grid button{text-align:left;padding:0;font-size:20px}.grid img,#sobre img{display:block;width:100%;border-radius:15px;object-fit:cover;aspect-ratio:1.15;margin-bottom:18px;transition:.35s}.grid img{object-position:bottom}.grid button:hover img{transform:translateY(-6px)}#sobre{align-items:center}#sobre img{aspect-ratio:1.1;object-position:center 58%}footer{background:#093421;color:white}footer p{color:white;font-size:16px}dialog{padding:12px;border:0;border-radius:15px;background:#103927;color:white}dialog img{display:block;max-height:75svh;max-width:85vw}dialog::backdrop{background:#00180de0}dialog button{position:absolute;top:18px;right:18px;background:#103927;font-size:26px}dialog div{padding:12px}
-@media(max-width:800px){nav{height:78px}.links,nav .cta{display:none}#toggle{display:block;font-size:26px}.links.show{display:grid;position:absolute;top:78px;left:0;width:100%;background:#093421;padding:28px 6%;gap:24px;z-index:2}.split,.grid{grid-template-columns:1fr;gap:24px}section,footer{padding-block:52px}.cover{object-position:80% 50%;height:102%;top:-2%}header{height:94svh;min-height:670px;max-height:880px}header:after{background:linear-gradient(#031c12a6,transparent 27%,#032518ac 49%,#032518fa 90%)}.intro{margin:auto 0 38px}.intro p{font-size:16px;margin:18px 0 24px;max-width:400px}h1{font-size:clamp(39px,10vw,66px);margin:14px 0}h1 span{display:inline}.caption{display:none}.row{padding-bottom:25px}.label{letter-spacing:1.6px}.controls{width:100%}.track{flex:1}.brand{transform:scale(.85);transform-origin:left}.grid img{aspect-ratio:1.45}#sobre img{margin:0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-
-.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.pair{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:2px;border-radius:18px;overflow:hidden;background:#dae6d7;isolation:isolate}
-.pair button{position:relative;overflow:hidden;aspect-ratio: .84;background:#123d2b}
-.pair img{height:100%;width:100%;margin:0;border-radius:0;object-position:center;transition:transform .65s}
-.pair button:after{content:'';position:absolute;inset:0;background:linear-gradient(#103e2417 35%,#062d2080 70%,#042b1bef)}
-.pair button:hover img,.pair button:focus-visible img{transform:scale(1.06)}
-.pair button:focus-visible{outline:3px solid var(--lime);outline-offset:-5px}
-.pair h3{pointer-events:none;position:absolute;bottom:8%;left:6%;right:4%;margin:0;color:white;font-size:clamp(22px,2.1vw,38px);font-weight:500;letter-spacing:-.035em}
-.pair svg{position:absolute;top:14px;right:14px;z-index:1;border-radius:100%;padding:9px;width:39px;background:#062e21a6;color:white}
-.pair img[src="TC_07404.webp"]{object-position:left}.pair img[src="TC_06661.webp"]{object-position:27% center}
-.pair img[src="TC_07615.webp"]{object-position:64% center}
-.pair img[src="station.webp"]{object-position:80% center}
-#sobre img{object-position:top}
-dialog{max-width:96vw;padding:0;border:0;overflow:hidden}dialog img{width:min(90vw,1100px);height:70svh;object-fit:contain;background:#03180f;max-width:none}
-dialog .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:90vw}
-dialog .bar button{position:static;flex:none}dialog span{text-align:center}
-@media(max-width:800px){
-.grid{display:flex;overflow:auto;scroll-snap-type:x mandatory;gap:14px;margin:25px -6vw 0;padding:0 6vw 16px;scroll-padding:0 6vw;scrollbar-color:#578854 #d2dfcf;scrollbar-width:thin}
-.pair{flex:0 0 min(94%,520px);scroll-snap-align:start}
-.pair button{aspect-ratio:.58}.pair h3{font-size:24px;bottom:22px}.pair svg{width:34px;top:10px;right:9px}
-dialog img{height:58svh}
-}
-@media(prefers-reduced-motion:reduce){.pair img{transition:none}}
-
-body{font-family:"Segoe UI",Arial,sans-serif;--lime:#c2f186}
-header:before,footer:before,.gallery:before{content:"";position:absolute;inset:0;background:url(relevo.svg) no-repeat;pointer-events:none;z-index:-1;opacity:.38;background-size:clamp(540px,60vw,1000px);background-position:-24vw 145%}
-header:before{background-position:-32vw 80%;opacity:.55}
-h1,h2{font-weight:650;letter-spacing:-.045em}em{font-weight:400}
-.intro .actions{display:flex;align-items:center;gap:24px}
-.download{display:inline-flex;align-items:center;gap:9px;color:white;border-bottom:1px solid var(--lime);padding:9px 0;font-weight:600;font-size:15px}
-.download svg{width:19px;stroke:var(--lime);fill:none;stroke-width:1.6}
-.download:hover{color:var(--lime)}
-.gallery,footer{isolation:isolate;position:relative}
-.gallery{background:#083a2c;color:white}
-.gallery:before,footer:before{background-position:right -24vw top -16vw;opacity:.45}
-.gallery .label{color:var(--lime)}
-.pair{border-radius:5px;gap:1px;background:#83aa76}
-.pair h3{font-weight:600}
-#sobre img{border-radius:4px;aspect-ratio:1;object-position:top}
-#sobre h2,#servicos em{color:#476525}
-footer{background:#092f25}
-@media(max-width:800px){
-.intro .actions{gap:16px;flex-wrap:wrap}
-.intro .cta{padding:15px 16px;font-size:14px}
-.download{font-size:14px}
-header:before{background-position:-330px bottom;opacity:.25}
-.gallery:before,footer:before{background-position:right -310px top -140px}
-.grid{scrollbar-color:#a8d777 #184d38}
-#sobre img{border-radius:4px}
-}
-@media(max-width:375px){.intro .actions{gap:12px}.intro .cta{font-size:13px;padding:14px 11px}.download{font-size:13px;gap:4px}}
-
-header:before,.gallery:before,footer:before,#servicos:before,#sobre:before{
- content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
- background:url("relevo.svg?v=2") repeat;background-size:clamp(630px,61vw,1120px);
- opacity:.66;mask-image:radial-gradient(ellipse 59% 67% at 0 95%,black,transparent 94%),radial-gradient(ellipse 43% 56% at 100% 0,black,transparent)
-}
-header:before{z-index:0;background-position:-17vw 16vh}
-header>*:not(.cover){position:relative}
-header nav{z-index:4}
-header .intro,header .row{z-index:1}
-#servicos,#sobre{position:relative;isolation:isolate}
-#servicos:before,#sobre:before{filter:brightness(.38);opacity:.34;mask-image:radial-gradient(ellipse 49% 65% at 12% 103%,black,transparent);background-position:-10vw 0}
-#sobre:before{mask-image:radial-gradient(ellipse 44% 63% at 101% 98%,black,transparent)}
-.gallery:before,footer:before{mask-image:radial-gradient(ellipse 60% 45% at 85% 0,black,transparent),radial-gradient(ellipse 40% 55% at 0 102%,black,transparent);background-position:right -150px top -202px}
-.survey{position:absolute!important;inset:3% 2%;pointer-events:none;opacity:.5;background:linear-gradient(#cbff9230 1px,transparent 1px),linear-gradient(90deg,#cbff9230 1px,transparent 1px);background-size:8.333% 12.5%;mask-image:linear-gradient(90deg,black,transparent 63%,black)}
-.survey:before,.survey:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#d4ffa4 0 1px,transparent 1px 16px) left top/100% 5px no-repeat}
-.survey:after{transform:rotate(180deg)}
-.north{position:absolute!important;right:var(--pad);bottom:110px;width:68px;color:#d5ffab;filter:drop-shadow(0 1px 4px #032619)}
-@media(max-width:800px){
-header:before{background-size:510px;background-position:-196px -108px;mask-image:radial-gradient(ellipse 79% 47% at 5% 7%,black,transparent),radial-gradient(ellipse 65% 40% at 101% 84%,black,transparent)}
-.north{bottom:24px;width:48px}
-.controls{width:calc(100% - 60px);gap:8px}
-#num{margin-left:0}
-.survey{inset:1.5% 3%}
-#servicos:before{mask-image:radial-gradient(ellipse 68% 40% at 98% 3%,black,transparent)}
-}
-</style>
-<header id="inicio"><div aria-hidden="true" class="survey"></div><svg class="north" aria-hidden="true" viewBox="0 0 80 98" fill="none" stroke="currentColor"><text x="40" y="13" text-anchor="middle" font-family="Arial" font-size="13" fill="currentColor" stroke="none">N</text><circle cx="40" cy="56" r="28"/><circle cx="40" cy="56" r="23"/><path d="M40 20v72M4 56h72"/><path d="M40 31L30 71L40 63L50 71Z" fill="currentColor"/></svg>
-<img class="cover" src="46370.webp" alt="Coleta em um córrego na Amazônia">
-<nav><a class="brand" href="#inicio" aria-label="AMOM Engenharia Ambiental"><svg viewBox="0 0 54 56" fill="none" stroke="currentColor" stroke-width="4"><path d="M3 55V3H51V55M10 25V11Q10 10 13 10H41Q44 10 44 12V25Z M10 55V32H22Q27 35 32 32H44V55M17 53V39Q27 42 37 39V53ZM23 47H31"/></svg><div><b>AMOM.</b><small>ENGENHARIA AMBIENTAL</small></div></a>
-<div class="links"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
-<a class="cta" href="https://wa.me/5591989140251"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17a10 10 0 1 1 4 4l-6 1z"/><path d="M8 7q-2 3 3 7t6 1l-3-2-1 1-4-4 1-1z"/></svg>Falar com Jamil</a><button id="toggle" aria-label="Menu" aria-expanded="false">☰</button></nav>
-<div class="intro"><div class="label">AMOM Engenharia Ambiental</div><h1>Engenharia <span>ambiental</span><br><em>na Amazônia.</em></h1><p>Licenciamento, estudos e monitoramento ambiental para empresas e indústrias que atuam na região amazônica.</p><div class="actions"><a class="cta" href="#servicos">Conheça os serviços</a><a class="download" href="Portfolio-AMOM.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8M8 16h6"/></svg>Baixar PDF</a></div></div>
-<div class="row"><div class="controls"><button aria-label="Foto anterior" onclick="slide(-1)"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" stroke="white" fill="none" stroke-width="1.7"/></svg></button><button aria-label="Próxima foto" onclick="slide(1)"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" stroke="white" fill="none" stroke-width="1.7"/></svg></button><b id="num">01</b><div class="track"><div></div></div>03</div><div class="caption"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M12 2C1 2 2 14 12 22 22 14 23 2 12 2Z"/><circle cx="12" cy="10" r="3"/></svg><span aria-live="polite">Águas superficiais · Pará</span></div></div></header>
-<main><section class="split" id="servicos"><div><div class="label">Serviços</div><h2>Áreas de <em>atuação</em></h2><p>A AMOM acompanha cada etapa do empreendimento, dos estudos iniciais ao monitoramento da operação.</p></div>
-<div><details><summary>Licenciamento ambiental</summary><p>Assessoria para licenças prévia, de instalação e de operação. Acompanhamento de obras, gestão de resíduos sólidos e elaboração de planos e relatórios de controle ambiental.</p></details>
-<details><summary>Recursos hídricos e efluentes</summary><p>Coleta em rios, nascentes e poços, medição de vazão e avaliação da potabilidade da água. A equipe também monitora efluentes, realiza testes de bombeamento e orienta pedidos de outorga.</p></details>
-<details><summary>Qualidade do ar</summary><p>Medição de partículas e gases em ambientes externos e internos. Em espaços fechados, a avaliação inclui fungos e bactérias.</p></details>
-<details><summary>Ruídos e vibrações</summary><p>Medição e acompanhamento dos níveis de ruído e vibração em obras, indústrias e áreas de mineração.</p></details>
-<details><summary>Solo, fauna e vegetação</summary><p>Diagnóstico de áreas contaminadas, planos de recuperação de áreas degradadas, acompanhamento de supressão vegetal e planejamento do resgate de fauna.</p></details>
-<details><summary>Estudos e geoprocessamento</summary><p>Análise de imagens de satélite, diagnósticos ambientais, estudos hidrogeológicos e estudos de impacto de vizinhança.</p></details></div></section>
-<section class="gallery" id="portfolio"><div class="label">Portfólio</div><h2>Trabalho <em>em campo</em></h2><div class="grid"></div></section>
-<section class="split" id="sobre"><img src="2.webp" loading="lazy" alt="Jamil em análise de água em Barcarena"><div><div class="label">Sobre o engenheiro</div><h2>Jamil Amorim</h2><strong>Engenheiro ambiental e sanitarista</strong><p>Especialista em análises ambientais, Jamil atua no Pará em campanhas de coleta, medição e avaliação da qualidade da água e do ar.</p><p>Na AMOM, trabalha com uma equipe multidisciplinar que atende desde pequenos empreendimentos até grandes indústrias na Amazônia.</p>CREA/PA 1520961367</div></section></main>
-<footer id="contato" class="split"><div><div class="label">Contato</div><h2>Vamos conversar <em>sobre seu projeto?</em></h2></div><div><a class="cta" href="https://wa.me/5591989140251">Falar pelo WhatsApp</a><p><a href="tel:+5591989140251">(91) 98914-0251</a></p><p><a href="mailto:jamil@amomengenharia.com">jamil@amomengenharia.com</a></p><a href="#inicio">Voltar ao início</a></div></footer>
-<dialog aria-label="Registro de campo"><button aria-label="Fechar" onclick="this.parentNode.close()">×</button><img alt=""><div class="bar"><button aria-label="Anterior" onclick="viewPhoto(-1)">❮</button><span aria-live="polite"></span><button aria-label="Próxima" onclick="viewPhoto(1)">❯</button></div></dialog>
-<script>
-const q=s=>document.querySelector(s),menu=q('.links'),btn=q('#toggle'),hero=q('.cover'),modal=q('dialog')
-btn.onclick=()=>{let open=menu.classList.toggle('show');btn.setAttribute('aria-expanded',open);btn.textContent=open?'×':'☰'}
-menu.onclick=()=>{if(menu.classList.contains('show'))btn.click()}
-let current=0
-const photos=[['46370','Águas superficiais · Pará'],['station','Qualidade do ar · Vitória do Xingu, PA'],['BBB14','Vistoria em campo']]
-function slide(d){current=(current+d+3)%3;let [src,title]=photos[current];hero.src=src+(src==='BBB14'?'.jpg':'.webp');hero.alt=title;q('.caption span').textContent=title;q('#num').textContent='0'+(current+1);q('.track div').style.width=(current+1)*100/3+'%';if(!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.animate([{opacity:.35},{opacity:1}],400)}
-let start
-hero.parentNode.ontouchstart=e=>start=e.touches[0].clientX
-hero.parentNode.ontouchend=e=>{let dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>70)slide(dx<0?1:-1)}
-
-const groups=[
- ['Coleta de água superficial',['4','Coleta de amostra com haste'],['TC_06661','Medição da largura do córrego']],
- ['Monitoramento do ar',['6','Ajuste do amostrador de ar'],['station','Estação de monitoramento ao ar livre']],
- ['Medição de ruído',['TC_07404','Técnico em medição de ruído'],['TC_07615','Medidor de nível sonoro em campo']],
- ['Coleta em rede de drenagem',['TC_07654','Coleta em caixa de drenagem'],['TC_07643','Transferência da amostra para o frasco']]
-]
-let selected=0,items=[]
-for(const [name,...images] of groups){
- const pair=document.createElement('article'),title=document.createElement('h3')
- pair.className='pair';title.textContent=name
- for(const [file,desc] of images){
-  const index=items.push({file,name,desc})-1,b=document.createElement('button'),img=new Image()
-  img.src=file+'.webp';img.alt=desc;img.loading='lazy'
-  b.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>'
-  b.setAttribute('aria-label','Ampliar · '+desc);b.append(img);pair.append(b)
-  b.onclick=()=>{selected=index;viewPhoto(0);modal.showModal()}
- }
- pair.append(title);q('.grid').append(pair)
-}
-function viewPhoto(delta){
- selected=(selected+delta+items.length)%items.length
- const {file,name,desc}=items[selected],img=q('dialog img')
- img.src=file+'.webp';img.alt=desc;q('dialog span').textContent=name+' · '+(selected+1)+' / '+items.length
-}
-modal.onkeydown=e=>{if(e.key==='ArrowRight')viewPhoto(1);if(e.key==='ArrowLeft')viewPhoto(-1)}
-modal.ontouchstart=e=>start=e.touches[0].clientX
-modal.ontouchend=e=>{const x=e.changedTouches[0].clientX-start;if(Math.abs(x)>50)viewPhoto(x<0?1:-1)}
-modal.onclick=e=>{if(e.target===modal)modal.close()}
-</script></html>
+*{box-sizing:border-box}body{margin:0;background:#04241c;color:white;font:16px/1.5 system-ui,sans-serif}main{width:min(100%,max(740px,100svh),1080px);margin:auto}section{position:relative;aspect-ratio:1}img{display:block;width:100%;height:auto}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}section a{position:absolute;border-radius:4px}section a:hover,section a:focus-visible{outline:2px solid #c2f186;background:#c2f18620}footer{display:flex;justify-content:center;gap:32px;padding:28px 0}footer a{color:#c2f186;text-underline-offset:5px}@media print{body{background:white}footer{display:none}section{break-after:page}main{width:100%}@page{size:640pt 640pt;margin:0}}
+</style><main><section id="pagina-1" aria-label="AMOM Engenharia Ambiental — Portfólio de serviços"><img width="1600" height="1600" alt="" src="pagina-1.webp" loading="eager"><div class="sr">Portfólio de serviços
+PARÁ   /   BRASIL
+N
+</div></section>
+<section id="pagina-2" aria-label="A empresa"><img width="1600" height="1600" alt="" src="pagina-2.webp" loading="lazy"><div class="sr">A EMPRESA
+Engenharia
+na Amazônia
+A AMOM acompanha empresas e
+indústrias desde a escolha da área
+de um empreendimento até o
+monitoramento da operação.
+No Pará, a equipe reúne
+observações de campo, análises
+de laboratório e mapas para
+orientar decisões sobre água, ar e
+solo.
+Jamil Amorim
+Engenheiro ambiental e sanitarista
+AMOM    /    ENGENHARIA AMBIENTAL
+02
+</div></section>
+<section id="pagina-3" aria-label="Licenciamento ambiental"><img width="1600" height="1600" alt="" src="pagina-3.webp" loading="lazy"><div class="sr">PLANEJAMENTO
+Licenciamento
+ambiental
+Licenças
+Assessoria nas etapas de licença prévia,
+de instalação e de operação.
+Outorga de água
+Estudos para captação superficial ou
+subterrânea e lançamento de efluentes.
+Estudos e planos
+Diagnóstico ambiental, análise de
+imagens de satélite e elaboração de
+planos de controle ambiental e de gestão
+de resíduos sólidos.
+AMOM    /    ENGENHARIA AMBIENTAL
+03
+</div></section>
+<section id="pagina-4" aria-label="Qualidade da água"><img width="1600" height="1600" alt="" src="pagina-4.webp" loading="lazy"><div class="sr">Qualidade da água
+Rios e nascentes
+Coleta de amostras, medição de vazão e
+avaliação de parâmetros físicos, químicos
+e biológicos.
+Água subterrânea
+Monitoramento de poços, testes de
+bombeamento e estudos
+hidrogeológicos.
+Potabilidade
+Análise da água para consumo humano
+em pontos da rede de abastecimento.
+Efluentes
+Avaliação da qualidade dos efluentes e
+do desempenho dos sistemas de
+tratamento.
+AMOM    /    ENGENHARIA AMBIENTAL
+04
+</div></section>
+<section id="pagina-5" aria-label="Qualidade do ar"><img width="1600" height="1600" alt="" src="pagina-5.webp" loading="lazy"><div class="sr">Qualidade do ar
+Ambientes externos
+Medição de partículas em suspensão e
+gases como ozônio, monóxido de carbono
+e dióxido de enxofre.
+Ambientes internos
+Avaliação de dióxido de carbono,
+partículas, fungos e bactérias em espaços
+fechados.
+AMOM    /    ENGENHARIA AMBIENTAL
+05
+</div></section>
+<section id="pagina-6" aria-label="Ruído e vibrações"><img width="1600" height="1600" alt="" src="pagina-6.webp" loading="lazy"><div class="sr">MONITORAMENTO
+Ruído e
+vibrações
+A equipe mede os níveis de
+ruído e acompanha vibrações
+em obras, indústrias e áreas de
+mineração.
+Os registros de campo
+permitem comparar diferentes
+pontos de medição e orientar
+medidas de controle.
+AMOM    /    ENGENHARIA AMBIENTAL
+06
+</div></section>
+<section id="pagina-7" aria-label="Solo e vegetação"><img width="1600" height="1600" alt="" src="pagina-7.webp" loading="lazy"><div class="sr">Solo e vegetação
+Qualidade do solo
+Diagnóstico de áreas contaminadas,
+avaliação de riscos e planejamento
+de ações de remediação.
+Recuperação de áreas
+Planos de recuperação de áreas
+degradadas, acompanhamento da
+supressão vegetal e planejamento
+do resgate de fauna.
+AMOM    /    ENGENHARIA AMBIENTAL
+07
+</div></section>
+<section id="pagina-8" aria-label="Contato"><img width="1600" height="1600" alt="" src="pagina-8.webp" loading="lazy"><div class="sr">Vamos conversar
+sobre seu projeto?
+Jamil Amorim
+Engenheiro ambiental e sanitarista  /  CREA-PA 1520961367
+Especialista em análises ambientais
+(91) 98914-0251
+jamil@amomengenharia.com
+Conheça o portfólio online
+N
+</div><a aria-label="WhatsApp" href="https://wa.me/5591989140251" style="left:6.25%;top:71.5625%;width:46.09375%;height:4.375%"></a><a aria-label="E-mail" href="mailto:jamil@amomengenharia.com" style="left:6.25%;top:77.34375%;width:46.09375%;height:4.375%"></a><a aria-label="Portfólio online" href="https://cerry0101.github.io/encomenda/" style="left:6.25%;top:87.8125%;width:46.09375%;height:4.375%"></a></section>
+</main><footer><a href="#pagina-1">Voltar à capa</a><a href="Portfolio-AMOM.pdf" download>Baixar PDF</a></footer></html>
