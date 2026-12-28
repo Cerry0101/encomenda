@@ -1,5 +1,5 @@
 main{background:#093b2d;color:#fbfcf5}
-main section{position:relative;isolation:isolate;scroll-margin-top:68px;padding-block:clamp(56px,6vw,110px)}
+main section{position:relative;isolation:isolate;scroll-margin-top:0;padding-block:clamp(56px,6vw,110px)}
 main section:after{position:absolute;content:"";inset:0;z-index:-1;pointer-events:none;background:url(relevo.svg) left -280px bottom -350px/800px no-repeat;mask-image:linear-gradient(35deg,#000,transparent 48%);opacity:.34}
 main .label,main h3,footer h3{color:var(--lime)}
 main p{color:inherit;line-height:1.55;margin:10px 0 20px}
@@ -15,9 +15,9 @@ main .foto:hover img,main #sobre .foto:hover img{transform:scale(1.045)}
 main #sobre .foto img{object-position:top}
 #sobre figcaption{margin-top:18px;font-size:16px}
 #sobre strong{display:block;font-size:22px;color:var(--lime)}
-main .indice{position:sticky;top:0;z-index:5;background:#052c22;justify-content:center;gap:clamp(18px,4vw,90px);height:66px;white-space:nowrap;font-size:16px;overflow:auto;scrollbar-width:thin;padding-inline:4vw;border:0}
-main .indice a{padding:12px 0;border-bottom:2px solid transparent}
-main .indice a:hover,main .indice a[aria-current]{color:var(--lime);border-color:currentColor}
+
+
+
 #licenciamento,#agua{background:#f7f9ee;color:#093b2d}
 #licenciamento{padding-block:0;padding-left:0;grid-template-columns:1.05fr 1fr}
 #licenciamento .copy{padding-block:6vw}
@@ -40,7 +40,7 @@ main .indice a:hover,main .indice a[aria-current]{color:var(--lime);border-color
 #solo img{object-position:center 12%}
 footer{border-top:1px solid #ffffff40;background:#042c21}
 @media(max-width:800px){
-main .indice{height:56px;justify-content:flex-start;font-size:15px;padding:0 6vw;gap:24px}
+
 .duo,.dados,#licenciamento,#ar{grid-template-columns:100%;gap:22px}
 #licenciamento,#ar{padding:48px 6vw}
 #licenciamento .copy,#ar .copy{padding:0}
@@ -52,18 +52,20 @@ main p{font-size:17px}
 .dados{margin-top:26px;gap:4px}
 .pilha{height:110vw;max-height:630px}
 #solo img{object-position:25% center}
-main section{scroll-margin-top:56px}
+main section{scroll-margin-top:0}
 }
 main #sobre h2{color:#fbfcf5}.pilha .foto:first-child img{object-position:left top}
 main #sobre{
- display:flex;align-items:center;min-height:clamp(550px,46vw,850px);
+ display:flex;align-items:center;justify-content:flex-end;min-height:clamp(550px,46vw,850px);
+}
+main #sobre:before{content:"";display:block;position:absolute;inset:0;z-index:-1;transform:scaleX(-1);opacity:1;filter:none;mask-image:none;
  background:linear-gradient(90deg,#052c24f7 0%,#052c24e6 27%,#052c2499 47%,#052c2412 76%),url(arvore.webp) 75% center/cover;
 }
-#sobre .copy{max-width:min(47vw,650px)}
+#sobre .copy{width:min(43vw,600px)}
 #sobre h2 em{display:block}
-#sobre:before{display:none}
-main #sobre:after{opacity:.3;mask-image:linear-gradient(36deg,black,transparent 32%)}
+
+main #sobre:after{transform:scaleX(-1);opacity:.3;mask-image:linear-gradient(36deg,black,transparent 32%)}
 @media(max-width:800px){
- main #sobre{align-items:end;padding-top:240px;background:linear-gradient(0deg,#042e26 0%,#052c24ef 37%,#052c24be 56%,#052c2410 90%),url(arvore.webp) 83% top/cover}
- #sobre .copy{max-width:100%}
+ main #sobre{align-items:end;padding-top:240px} main #sobre:before{background:linear-gradient(0deg,#042e26 0%,#052c24ef 37%,#052c24be 56%,#052c2410 90%),url(arvore.webp) 83% top/cover}
+ #sobre .copy{width:96%}
 }
