@@ -55,34 +55,24 @@ main p{font-size:17px}
 main section{scroll-margin-top:0}
 }
 main #sobre h2{color:#fbfcf5}.pilha .foto:first-child img{object-position:left top}
-main #sobre{
- display:flex;align-items:center;justify-content:flex-end;min-height:clamp(550px,46vw,850px);
-}
 
-main #sobre{background:#052c24}
-main #sobre:before{
- content:"";position:absolute;inset:0 auto 0 0;width:48%;z-index:-1;opacity:1;filter:none;mask-image:none;
- background:linear-gradient(90deg,transparent 60%,#052c2412 74%,#052c24 100%),url(campo-amom.jpg) center 47%/cover no-repeat;
-}
-#sobre .copy{width:min(43vw,600px)}
+main #sobre{background:#17513e;grid-template-columns: .93fr 1fr;gap:8vw;padding-block:clamp(64px,6vw,104px) clamp(85px,8vw,132px)}
+main #sobre:before,main #sobre:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.55;filter:none;background:url(relevo.svg) left -210px top -300px/760px no-repeat;mask-image:radial-gradient(ellipse 60% 84% at left top,black,transparent)}
+main #sobre:after{transform:rotate(180deg)}
+main #sobre .foto{aspect-ratio:1;width:100%;max-width:565px;justify-self:center;outline:1px solid #c4ef9980;outline-offset:9px;border-radius:3px}
+main #sobre .foto img{object-position:center 46%}
 #sobre h2 em{display:block}
-main #sobre:after{transform:scaleX(-1);opacity:.3;mask-image:linear-gradient(36deg,black,transparent 32%)}
+.folha{position:absolute;inset:auto var(--pad) 24px;display:flex;align-items:center;gap:17px;color:#c4e6aa;pointer-events:none}
+.folha:before,.folha:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,currentColor);opacity:.65}
+.folha:after{transform:scaleX(-1)}
+.folha svg{width:24px;height:24px;opacity:.85}
+#agua .folha,#licenciamento .folha{color:#57814c}
+#licenciamento,#ar{padding-bottom:70px}
+#agua{border-top:none}
+#agua,#ruido,#solo{padding-bottom:max(90px,7vw)}
 @media(max-width:800px){
- main #sobre{align-items:end;padding-top:clamp(300px,88vw,540px)}
- main #sobre:before{width:100%;height:clamp(365px,106vw,650px);background:linear-gradient(0deg,#052c24,transparent 37%),url(campo-amom.jpg) center 45%/cover no-repeat}
- #sobre .copy{width:100%}
-}
-
-main #sobre{background:#052c24}
-main #sobre:before{
- content:"";position:absolute;inset:0 auto 0 0;width:48%;z-index:-1;opacity:1;filter:none;mask-image:none;
- background:linear-gradient(90deg,transparent 60%,#052c2412 74%,#052c24 100%),url(campo-amom.jpg) center 47%/cover no-repeat;
-}
-#sobre .copy{width:min(43vw,600px)}
-#sobre h2 em{display:block}
-main #sobre:after{transform:scaleX(-1);opacity:.3;mask-image:linear-gradient(36deg,black,transparent 32%)}
-@media(max-width:800px){
- main #sobre{align-items:end;padding-top:clamp(300px,88vw,540px)}
- main #sobre:before{width:100%;height:clamp(365px,106vw,650px);background:linear-gradient(0deg,#052c24,transparent 37%),url(campo-amom.jpg) center 45%/cover no-repeat}
- #sobre .copy{width:100%}
+ main #sobre{grid-template-columns:100%;gap:42px;padding:50px 7vw 76px}
+ main #sobre .foto{width:94%;max-width:430px;outline-offset:6px}
+ main #sobre .copy{max-width:520px;justify-self:center}
+ #sobre p:last-child{margin-bottom:0}
 }
